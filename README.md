@@ -1,2 +1,7 @@
-# chat
-online chat with server basic lavel
+# online chat 💻
+## what i used 
+
+- Customtkinter
+- socket
+- threading
+
